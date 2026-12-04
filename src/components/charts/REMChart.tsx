@@ -16,7 +16,7 @@ export default function REMChart() {
   return (
     <ChartCard
       title="Inflación Esperada — REM (BCRA)"
-      subtitle={isLive ? `IPC mensual (%) · Actualizado ${updatedAt} · BCRA` : 'Mediana + p10–p90 · REM ago-26 (BCRA 04/09) · IPC INDEC. Ago 1,7% acertó. Sep 1,8 → Feb-27 1,6.'}
+      subtitle={isLive ? `IPC mensual (%) · Actualizado ${updatedAt} · BCRA` : 'Mediana + p10–p90 · REM nov-26 (BCRA 04/12) · IPC INDEC. Oct 2,2% vs 1,8% esperado. Nov 1,8 → May-27 1,6.'}
       isLive={isLive}
       csvData={csvData}
       csvFileName="rem-inflacion-esperada"
