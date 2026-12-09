@@ -71,11 +71,11 @@ export default function ActividadPage() {
         </div>
         <div id="ipi" className="scroll-mt-24">
           <p className="mb-3 text-[13px] text-[var(--fg-1)]">
-            IPI manufacturero de septiembre 2026: −1,8% interanual y +0,7% mensual desestacionalizado; acumulado enero–septiembre −2,6% (INDEC, publicado el 06/11/2026).
+            IPI manufacturero de octubre 2026: −2,7% interanual y +0,7% mensual desestacionalizado; acumulado enero–octubre −2,6% (INDEC, publicado el 09/12/2026).
           </p>
           <p className="-mt-2 mb-3 text-[12px] text-[var(--fg-2)]">
-            Nivel general (serie original) 122,4. Sin serie gráfica cargada todavía. Fuente:{' '}
-            <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipi_manufacturero_11_2630BE216D2B.pdf" className="underline" rel="noopener" target="_blank">INDEC, Índice de producción industrial manufacturero, septiembre de 2026</a>.
+            Nivel general (serie original) 123,0. Sin serie gráfica cargada todavía. Fuente:{' '}
+            <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipi_manufacturero_12_265D36F4DD33.pdf" className="underline" rel="noopener" target="_blank">INDEC, Índice de producción industrial manufacturero, octubre de 2026</a>.
           </p>
         </div>
         <div id="ucii" className="scroll-mt-24">
