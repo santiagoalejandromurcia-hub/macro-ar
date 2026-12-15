@@ -38,9 +38,9 @@ export const MANUAL_CPI: Partial<
   Record<MundoCountryId, { value: number | null; asOf: string; note: string }>
 > = {
   AR: {
-    value: 33.1,
-    asOf: '2026-10',
-    note: 'INDEC IPC nivel general, variación interanual octubre 2026 (publicado 12/11/2026; no el 2,2% mensual)',
+    value: 31.9,
+    asOf: '2026-11',
+    note: 'INDEC IPC nivel general, variación interanual noviembre 2026 (publicado 15/12/2026; no el 1,5% mensual)',
   },
   CL: {
     value: 4.1,

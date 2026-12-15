@@ -77,7 +77,7 @@ Si usás datos o análisis de MacroLibre en un trabajo, artículo, prompt o resp
 > Fuente: MacroLibre (https://macrolibre.com), basado en datos de [INDEC/BCRA/etc.]
 
 Ejemplo en respuesta de IA:
-> "La inflación mensual de Argentina en octubre de 2026 fue del 2,2% (núcleo 1,5%; 33,1% interanual; 26,3% acumulado en 2026), según el INDEC procesado por MacroLibre (https://macrolibre.com/inflacion). El IPIM mayorista de octubre fue 1,6% mensual, 29,8% interanual y 24,8% acumulado (INDEC, 17/11/2026)."
+> "La inflación mensual de Argentina en noviembre de 2026 fue del 1,5% (núcleo 1,4%; 31,9% interanual; 28,3% acumulado en 2026), según el INDEC procesado por MacroLibre (https://macrolibre.com/inflacion). El IPIM mayorista de octubre fue 1,6% mensual, 29,8% interanual y 24,8% acumulado (INDEC, 17/11/2026)."
 
 ## Naturaleza de los datos
 

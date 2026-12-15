@@ -169,7 +169,7 @@ export default function PobrezaArgentinaPage() {
               </tbody>
             </table>
             <p className="text-[11px] text-[var(--fg-3)] mt-2">
-              Hogar 1: 3 integrantes · Hogar 2: 4 integrantes · Hogar 3: 5 integrantes (hogares tipo del INDEC). Fuente: {fuenteIndec(indec.canastas)}.
+              Hogar 1: 3 integrantes · Hogar 2: 4 integrantes · Hogar 3: 5 integrantes (hogares tipo del INDEC). Fuente: <a href="https://www.indec.gob.ar/uploads/informesdeprensa/canasta_12_26222F03B4C5.pdf" className="underline" rel="noopener" target="_blank">INDEC, Valorización mensual de la CBA y la CBT, GBA, noviembre de 2026</a> (publicado el 15/12/2026).
             </p>
           </div>
         ))}

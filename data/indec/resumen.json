@@ -1553,9 +1553,9 @@
  "ipc": {
   "fuente": "INDEC — API de datos (api.indec.gob.ar)",
   "servicio": "ipc_nacional",
-  "fechaConsulta": "2026-11-12T19:17:56.262Z",
-  "ultimoPeriodo": "202610",
-  "fechaPublicacion": "2026-11-12",
+  "fechaConsulta": "2026-12-15T19:18:09.087Z",
+  "ultimoPeriodo": "202611",
+  "fechaPublicacion": "2026-12-15",
   "serie": [
    {
     "periodo": "202312",
@@ -2081,164 +2081,179 @@
     "bienes": 1.9,
     "servicios": 2.7,
     "observaciones": null
+   },
+   {
+    "periodo": "202611",
+    "date": "Nov 26",
+    "mensual": 1.5,
+    "interanual": 31.9,
+    "acumulada": 28.3,
+    "indice": 12980.68,
+    "nucleo": 1.4,
+    "nucleoIa": 29.2,
+    "regulados": 2.6,
+    "estacional": -0.4,
+    "bienes": 0.8,
+    "servicios": 2.8,
+    "observaciones": null
    }
   ],
   "regiones": [
    {
     "region": "Nacional",
-    "mensual": 2.2,
-    "interanual": 33.1,
-    "acumulada": 26.3
+    "mensual": 1.5,
+    "interanual": 31.9,
+    "acumulada": 28.3
    },
    {
     "region": "GBA",
-    "mensual": 2,
-    "interanual": 33,
-    "acumulada": 26.3
+    "mensual": 1.8,
+    "interanual": 32.1,
+    "acumulada": 28.5
    },
    {
     "region": "Pampeana",
-    "mensual": 2.6,
-    "interanual": 33.4,
-    "acumulada": 26.5
+    "mensual": 1.4,
+    "interanual": 32,
+    "acumulada": 28.3
    },
    {
     "region": "Noreste",
-    "mensual": 1.5,
-    "interanual": 35.9,
-    "acumulada": 28.4
+    "mensual": 0.6,
+    "interanual": 33.6,
+    "acumulada": 29.2
    },
    {
     "region": "Noroeste",
-    "mensual": 1.7,
-    "interanual": 33,
-    "acumulada": 26.7
+    "mensual": 0.6,
+    "interanual": 30.8,
+    "acumulada": 27.5
    },
    {
     "region": "Cuyo",
-    "mensual": 2.3,
-    "interanual": 33,
-    "acumulada": 25.6
+    "mensual": 1.6,
+    "interanual": 31.4,
+    "acumulada": 27.7
    },
    {
     "region": "Patagonia",
-    "mensual": 2.5,
-    "interanual": 30.4,
-    "acumulada": 24.2
+    "mensual": 2.2,
+    "interanual": 30.2,
+    "acumulada": 26.9
    }
   ],
   "divisiones": [
    {
     "codigo": "01",
     "descripcion": "Alimentos y bebidas no alcohólicas",
-    "mensual": 2,
-    "interanual": 34.6,
-    "acumulada": 27
+    "mensual": 0.1,
+    "interanual": 31.1,
+    "acumulada": 27.1
    },
    {
     "codigo": "02",
     "descripcion": "Bebidas alcohólicas y tabaco",
-    "mensual": 0.8,
-    "interanual": 20.6,
-    "acumulada": 15.9
+    "mensual": 0.6,
+    "interanual": 19.9,
+    "acumulada": 16.6
    },
    {
     "codigo": "03",
     "descripcion": "Prendas de vestir y calzado",
-    "mensual": 2.2,
-    "interanual": 10,
-    "acumulada": 8.3
+    "mensual": 1.4,
+    "interanual": 11,
+    "acumulada": 9.8
    },
    {
     "codigo": "04",
     "descripcion": "Vivienda, agua, electricidad, gas y otros combustibles",
-    "mensual": 4.2,
-    "interanual": 51.1,
-    "acumulada": 41.3
+    "mensual": 3.5,
+    "interanual": 51.3,
+    "acumulada": 46.3
    },
    {
     "codigo": "05",
     "descripcion": "Equipamiento y mantenimiento del hogar",
-    "mensual": 1.4,
-    "interanual": 23.5,
-    "acumulada": 19.7
+    "mensual": 2.6,
+    "interanual": 25.2,
+    "acumulada": 22.8
    },
    {
     "codigo": "06",
     "descripcion": "Salud",
-    "mensual": 1.7,
-    "interanual": 33.1,
-    "acumulada": 27.3
+    "mensual": 2,
+    "interanual": 32.6,
+    "acumulada": 29.9
    },
    {
     "codigo": "07",
     "descripcion": "Transporte",
-    "mensual": 2.1,
-    "interanual": 34.4,
-    "acumulada": 25.4
+    "mensual": 1.5,
+    "interanual": 32.4,
+    "acumulada": 27.3
    },
    {
     "codigo": "08",
     "descripcion": "Comunicación",
-    "mensual": 2,
-    "interanual": 36.9,
-    "acumulada": 29.1
+    "mensual": 2.1,
+    "interanual": 36.1,
+    "acumulada": 31.8
    },
    {
     "codigo": "09",
     "descripcion": "Recreación y cultura",
-    "mensual": 3.3,
-    "interanual": 34.3,
-    "acumulada": 27.9
+    "mensual": 2.7,
+    "interanual": 34.7,
+    "acumulada": 31.4
    },
    {
     "codigo": "10",
     "descripcion": "Educación",
-    "mensual": 1.3,
-    "interanual": 39.4,
-    "acumulada": 35.8
+    "mensual": 1.8,
+    "interanual": 38.8,
+    "acumulada": 38.2
    },
    {
     "codigo": "11",
     "descripcion": "Restaurantes y hoteles",
-    "mensual": 1.5,
-    "interanual": 33.6,
-    "acumulada": 26.4
+    "mensual": 1.7,
+    "interanual": 32.6,
+    "acumulada": 28.5
    },
    {
     "codigo": "12",
     "descripcion": "Bienes y servicios varios",
-    "mensual": 2.3,
-    "interanual": 32.3,
-    "acumulada": 25.7
+    "mensual": 1.9,
+    "interanual": 31.4,
+    "acumulada": 28.1
    }
   ]
  },
  "canastas": {
   "fuente": "INDEC — API de datos (api.indec.gob.ar)",
   "servicio": "valorizacion_canastas_cba_cbt",
-  "fechaConsulta": "2026-11-12T19:17:56.262Z",
-  "ultimoPeriodo": "202610",
-  "fechaPublicacion": "2026-11-12",
-  "periodo": "202610",
+  "fechaConsulta": "2026-12-15T19:18:38.075Z",
+  "ultimoPeriodo": "202611",
+  "fechaPublicacion": "2026-12-15",
+  "periodo": "202611",
   "regiones": [
    {
     "region": "GBA",
     "cba": {
-     "adultoEquivalente": 246362.93,
-     "mensual": 3.1,
-     "interanual": 39.9,
-     "hogar1": 606052.81,
-     "hogar2": 761261.45,
-     "hogar3": 800679.52
+     "adultoEquivalente": 245193.09,
+     "mensual": -0.5,
+     "interanual": 33.8,
+     "hogar1": 603175,
+     "hogar2": 757646.65,
+     "hogar3": 796877.54
     },
     "cbt": {
-     "adultoEquivalente": 546925.7,
-     "mensual": 3.5,
-     "interanual": 39.2,
-     "hogar1": 1345437.22,
-     "hogar2": 1690000.41,
-     "hogar3": 1777508.52
+     "adultoEquivalente": 549232.52,
+     "mensual": 0.4,
+     "interanual": 35,
+     "hogar1": 1351112,
+     "hogar2": 1697128.49,
+     "hogar3": 1785005.69
     },
     "observaciones": null
    }

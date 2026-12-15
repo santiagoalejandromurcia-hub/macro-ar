@@ -4,11 +4,11 @@ import {
 } from '@/components/Charts';
 import InflacionMayoristaChart from '@/components/InflacionMayoristaChart';
 import { inflacionData, inflacionMayoristaData } from '@/data/macroData';
-import { indec, fuenteIndec, num } from '@/data/indec';
+import { indec, num } from '@/data/indec';
 
 export const metadata = {
   title: 'Inflación Argentina en tiempo real — IPC, IPIM y REM',
-  description: 'IPC octubre 2026: 2,2% mensual · núcleo 1,5% · 33,1% interanual · 26,3% acumulado. IPIM octubre 1,6% · 29,8% i.a. · 24,8% acum. REM del BCRA. Datos INDEC.',
+  description: 'IPC noviembre 2026: 1,5% mensual · núcleo 1,4% · 31,9% interanual · 28,3% acumulado. IPIM octubre 1,6% · 29,8% i.a. · 24,8% acum. REM del BCRA. Datos INDEC.',
   alternates: { canonical: 'https://macrolibre.com/inflacion' },
 };
 
@@ -31,7 +31,7 @@ export default function InflacionPage() {
           IPC mensual, interanual, núcleo, inflación mayorista (IPIM) y expectativas REM del BCRA. Fuente: INDEC, BCRA.
         </p>
         <p className="text-theme-primary font-medium ml-11 mt-2">
-          Inflación de octubre 2026: 2,2% mensual (INDEC, publicado el 12/11)
+          Inflación de noviembre 2026: 1,5% mensual (INDEC, publicado el 15/12)
         </p>
         <div className="mt-5 h-px bg-gradient-to-r from-ar-celeste/30 via-ar-gold/20 to-transparent" />
       </div>
@@ -82,7 +82,7 @@ export default function InflacionPage() {
             ))}
           </tbody>
         </table>
-        <p className="text-[11px] text-theme-muted mt-2">Fuente: {fuenteIndec(indec.ipc)}. Nivel general nacional, base dic-2016=100.</p>
+        <p className="text-[11px] text-theme-muted mt-2">Fuente: <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf" className="underline" rel="noopener" target="_blank">INDEC, Índice de precios al consumidor, noviembre de 2026</a> (publicado el 15/12/2026). Nivel general nacional, base dic-2016=100.</p>
       </div>
 
       {/* IPC por región y por división (último mes, SSR) — solo filas con dato */}
@@ -113,7 +113,7 @@ export default function InflacionPage() {
                 ))}
               </tbody>
             </table>
-            <p className="text-[11px] text-theme-muted mt-2">Fuente: {fuenteIndec(indec.ipc)}.</p>
+            <p className="text-[11px] text-theme-muted mt-2">Fuente: <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf" className="underline" rel="noopener" target="_blank">INDEC, Índice de precios al consumidor, noviembre de 2026</a> (publicado el 15/12/2026).</p>
           </div>
         ))}
       </div>
