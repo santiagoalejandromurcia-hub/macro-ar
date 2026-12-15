@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { InflacionMensualChart, InflacionInteranualChart, REMChart, InflacionLargoPlazoChart } from '@/components/Charts';
 import InflacionMayoristaChart from '@/components/InflacionMayoristaChart';
 import { inflacionData, inflacionMayoristaData } from '@/data/macroData';
+import { indec, ipcUltimo, periodoLargo, num } from '@/data/indec';
 
 const SITE_URL = 'https://macrolibre.com';
 
@@ -113,6 +114,23 @@ export default function InflacionArgentinaPage() {
         <h1 className="text-2xl sm:text-3xl font-bold text-[var(--fg-0)] mb-4 leading-tight" style={{ fontFamily: "'Instrument Serif', serif" }}>
           Inflación Argentina — IPC mensual e interanual 2026
         </h1>
+
+        {ipcUltimo?.mensual != null && indec.ipc.ultimoPeriodo && (
+          <p className="text-[15px] text-[var(--fg-0)] font-medium mb-5">
+            {`Inflación de ${periodoLargo(indec.ipc.ultimoPeriodo)}: ${num(ipcUltimo.mensual)}% mensual (`}
+            <a
+              href="https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-[var(--celeste)]"
+            >
+              INDEC
+            </a>
+            {indec.ipc.fechaPublicacion
+              ? `, publicado el ${indec.ipc.fechaPublicacion.slice(8, 10)}/${indec.ipc.fechaPublicacion.slice(5, 7)})`
+              : ')'}
+          </p>
+        )}
 
         {(() => {
           const ipc = inflacionData[inflacionData.length - 1];
