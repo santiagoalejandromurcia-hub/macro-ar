@@ -342,7 +342,7 @@ export const remData = [
   { period: 'Ago 26', mediana: 1.7, actual: 1.7, r25: 1.7, r75: 1.8, r10: 1.6, r90: 2.0 },
   { period: 'Sep 26', mediana: 1.9, actual: 1.9, r25: 1.8, r75: 2.0, r10: 1.6, r90: 2.0 }, // REM sep-26 · IPC INDEC 1.9%
   { period: 'Oct 26', mediana: 1.8, actual: 2.2, r25: 1.7, r75: 1.9, r10: 1.7, r90: 2.0 }, // REM oct-26 · IPC INDEC 2.2%
-  { period: 'Nov 26', mediana: 1.8, actual: null, r25: 1.8, r75: 1.9, r10: 1.7, r90: 2.0 },
+  { period: 'Nov 26', mediana: 1.8, actual: 1.5, r25: 1.8, r75: 1.9, r10: 1.7, r90: 2.0 }, // REM nov-26 · IPC INDEC 1.5% (15/12/2026)
   { period: 'Dic 26', mediana: 1.9, actual: null, r25: 1.8, r75: 2.0, r10: 1.7, r90: 2.2 },
   { period: 'Ene 27', mediana: 1.8, actual: null, r25: 1.7, r75: 1.9, r10: 1.6, r90: 2.1 },
   { period: 'Feb 27', mediana: 1.7, actual: null, r25: 1.6, r75: 1.8, r10: 1.5, r90: 1.9 },

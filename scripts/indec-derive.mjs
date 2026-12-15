@@ -44,7 +44,8 @@ const ipcIdx = new Map();
 for (const r of ipcS.datos) ipcIdx.set(`${r.region}|${r.clasificador}|${r.codigo}|${r.tipo_de_indicador}|${r.periodo}`, r);
 const ipcV = (reg, cl, cod, t, p) => r1(ipcIdx.get(`${reg}|${cl}|${cod}|${t}|${p}`)?.valor);
 const ipcPeriodos = [...new Set(ipcS.datos.map((r) => r.periodo))].sort().filter((p) => p >= '202312');
-const ENR = 'Estacional, Núcleo y Regulados', BYS = 'Bienes y servicios';
+// El INDEC renombró el clasificador (antes 'Estacional, Núcleo y Regulados').
+const ENR = 'Estacionales, Núcleo y Regulados', BYS = 'Bienes y servicios';
 const ipc = ipcPeriodos.map((p) => ({
   periodo: p, date: lbl(p),
   mensual: ipcV('Nacional', 'IPC', '0', 'v_m', p), interanual: ipcV('Nacional', 'IPC', '0', 'v_ia', p), acumulada: ipcV('Nacional', 'IPC', '0', 'v_acum', p),
