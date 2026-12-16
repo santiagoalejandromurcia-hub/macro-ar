@@ -16,7 +16,7 @@ import { useChartTheme, ThemedTooltip } from './useChartTheme';
 import { indec, num, periodoLargo, fechaCorta } from '@/data/indec';
 
 /**
- * UCII — solo los puntos verificados en el informe técnico de septiembre 2026.
+ * UCII — solo los puntos verificados en el informe técnico de octubre 2026.
  * La API del INDEC no publica esta serie; no se inventa historia.
  */
 const BAR_COLORS = ['#0070C2', '#5CBDFF', '#0099FF'];
@@ -28,25 +28,25 @@ export default function UciiChart() {
   if (!puntos.length) return null;
 
   const last = puntos[puntos.length - 1];
-  const ago = puntos.find((d) => d.periodo === '202608');
-  const sep25 = puntos.find((d) => d.periodo === '202509');
+  const sep = puntos.find((d) => d.periodo === '202609');
+  const oct25 = puntos.find((d) => d.periodo === '202510');
   const publicado = fechaCorta(meta.fechaPublicacion);
   const fuente = publicado
     ? `INDEC, publicado el ${publicado}`
     : `INDEC, dato hasta ${periodoLargo(meta.ultimoPeriodo)}`;
 
   const kpis = [
-    ['Septiembre 2026', last?.periodo === '202609' ? last.valor : null, last?.periodo === '202609' ? last.observaciones : null],
-    ['Agosto 2026', ago?.valor ?? null, ago?.observaciones ?? null],
-    ['Septiembre 2025', sep25?.valor ?? null, sep25?.observaciones ?? null],
+    ['Octubre 2026', last?.periodo === '202610' ? last.valor : null, last?.periodo === '202610' ? last.observaciones : null],
+    ['Septiembre 2026', sep?.valor ?? null, sep?.observaciones ?? null],
+    ['Octubre 2025', oct25?.valor ?? null, oct25?.observaciones ?? null],
   ].filter(([, v]) => v != null) as Array<[string, number, string | null]>;
 
   const csvData = puntos as unknown as Record<string, unknown>[];
   const sub = [
     last?.periodo ? periodoLargo(last.periodo) : null,
     last?.valor != null ? `${num(last.valor)}%` : null,
-    ago?.valor != null ? `agosto ${num(ago.valor)}%${ago.observaciones ? ' (revisado)' : ''}` : null,
-    sep25?.valor != null ? `sep-25 ${num(sep25.valor)}%` : null,
+    sep?.valor != null ? `septiembre ${num(sep.valor)}%${sep.observaciones ? ' (revisado)' : ''}` : null,
+    oct25?.valor != null ? `oct-25 ${num(oct25.valor)}%` : null,
     fuente,
   ].filter(Boolean).join(' · ');
 

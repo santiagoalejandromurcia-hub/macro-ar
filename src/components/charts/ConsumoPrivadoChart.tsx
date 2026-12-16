@@ -32,7 +32,7 @@ export default function ConsumoPrivadoChart() {
   return (
     <ChartCard
       title="Consumo Privado — Serie desestacionalizada"
-      subtitle={isLive ? `Base I-17 = 100 · Actualizado ${updatedAt} · INDEC` : 'Base I-17 = 100 · Q2-26 −2,4% s.e. · Fuente: Econométrica en base a INDEC 17/09/2026'}
+      subtitle={isLive ? `Base I-17 = 100 · Actualizado ${updatedAt} · INDEC` : 'Base I-17 = 100 · Q3-26 +0,9% s.e. · Fuente: Econométrica en base a INDEC 16/12/2026'}
       isLive={isLive}
       csvData={csvData}
       csvFileName="consumo-privado"
@@ -73,7 +73,7 @@ export default function ConsumoPrivadoChart() {
         <span><span className="inline-block w-2 h-2 rounded-full mr-1" style={{ background: '#E73F25' }} />J×C 2017-2019</span>
         <span><span className="inline-block w-2 h-2 rounded-full mr-1" style={{ background: '#0099FF' }} />Fernández 2019-2023</span>
         <span><span className="inline-block w-2 h-2 rounded-full mr-1" style={{ background: '#0070C2' }} />Milei 2024-2025</span>
-        <span className="ml-auto text-theme-primary font-semibold">II-26 vs II-24: <span className="text-ar-green">+12,1%</span> · s.e. −2,4%</span>
+        <span className="ml-auto text-theme-primary font-semibold">III-26 vs III-24: <span className="text-ar-green">+9,8%</span> · s.e. +0,9%</span>
       </div>
     </ChartCard>
   );

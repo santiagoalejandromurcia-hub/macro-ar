@@ -19,7 +19,7 @@ import { useIndicatorData } from '@/hooks/useIndicatorData';
 /**
  * PBI — Serie desestacionalizada (Base I-17 = 100)
  * Fuente: Econométrica en base a INDEC.
- * II-26: −0,6% trim. desest. (INDEC 17/09/2026).
+ * III-26: −1,6% trim. desest. (INDEC 16/12/2026); II-26 revisado a −1,0%.
  */
 export default function PBIDesestacionalizadoChart() {
   const t = useChartTheme();
@@ -70,7 +70,7 @@ export default function PBIDesestacionalizadoChart() {
         <span><span className="inline-block w-2 h-2 rounded-full mr-1" style={{ background: '#E73F25' }} />J×C</span>
         <span><span className="inline-block w-2 h-2 rounded-full mr-1" style={{ background: '#0099FF' }} />Fernández (pico II-22 ~104)</span>
         <span><span className="inline-block w-2 h-2 rounded-full mr-1" style={{ background: '#0070C2' }} />Milei (mín II-24 ~95)</span>
-        <span className="ml-auto text-theme-primary font-semibold">II-26 vs II-24: <span className="text-ar-green">+7,9%</span> · s.e. −0,6%</span>
+        <span className="ml-auto text-theme-primary font-semibold">III-26 vs III-24: <span className="text-ar-green">+4,3%</span> · s.e. −1,6%</span>
       </div>
     </ChartCard>
   );
