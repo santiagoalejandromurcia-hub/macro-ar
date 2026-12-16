@@ -16,7 +16,7 @@ export default function SectorChart() {
   return (
     <ChartCard
       title="PIB por Sector"
-      subtitle={isLive ? `Var. interanual Q2-26 (%) · Actualizado ${updatedAt} · INDEC` : 'Var. interanual Q2-26 (%) · Fuente: INDEC 17/09/2026'}
+      subtitle={isLive ? `Var. interanual Q3-26 (%) · Actualizado ${updatedAt} · INDEC` : 'Var. interanual Q3-26 (%) · Fuente: INDEC 16/12/2026'}
       isLive={isLive}
       csvData={csvData}
       csvFileName="actividad-por-sector"

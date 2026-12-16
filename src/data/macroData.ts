@@ -43,11 +43,11 @@ export const kpiCards: KPICard[] = [
   {
     id: 'pbi',
     title: 'PBI Real',
-    value: '+2.0%',
-    change: -0.6,
-    changeLabel: 'var. i.a. (Q2-26) · −0,6% s.e.',
+    value: '-1.3%',
+    change: -1.6,
+    changeLabel: 'var. i.a. (Q3-26) · −1,6% s.e.',
     icon: '📈',
-    updatedAt: 'Q2-26',
+    updatedAt: 'Q3-26',
     source: 'INDEC',
   },
   {
@@ -117,7 +117,8 @@ export const emaeData: Array<{ date: string; value: number; desest?: number; tre
   }));
 
 // PBI Trimestral (variación interanual % YoY)
-// Último: INDEC Informe de Avance 17/09/2026 · Q2-26 +2,0% i.a. · −0,6% s.e.
+// Último: INDEC Informe de Avance 16/12/2026 · Q3-26 −1,3% i.a. · −1,6% s.e. · acumulado ene–sep +1,0%
+// Q2-26 revisado en el informe del 16/12/2026: +1,9% i.a. (antes +2,0%) · −1,0% s.e. (antes −0,6%).
 export const pbiData = [
   { quarter: 'Q1 23', yoy: 1.3 },
   { quarter: 'Q2 23', yoy: -0.5 },
@@ -132,36 +133,38 @@ export const pbiData = [
   { quarter: 'Q3 25', yoy: 3.3 },
   { quarter: 'Q4 25', yoy: 3.8 },
   { quarter: 'Q1 26', yoy: 2.3 },     // INDEC 23/06/2026 · +0,7% trim. desest.
-  { quarter: 'Q2 26', yoy: 2.0 },     // INDEC 17/09/2026 · −0,6% trim. desest. · semestre +2,2%
+  { quarter: 'Q2 26', yoy: 1.9 },     // INDEC 16/12/2026 (revisado; 17/09/2026: +2,0%) · −1,0% trim. desest.
+  { quarter: 'Q3 26', yoy: -1.3 },    // INDEC 16/12/2026 · −1,6% trim. desest. · acumulado ene–sep +1,0%
 ];
 
-/** Demanda: PIB = C + I + X − M. INDEC Q2-26 (17/09/2026). Existencias no publicadas (///). */
+/** Demanda: PIB = C + I + X − M. INDEC Q3-26 (16/12/2026). Existencias no publicadas (///). semestre = acumulado ene–sep. */
 export const pbiDemandaQ2 = {
-  period: 'Q2 26',
-  released: '2026-09-17',
-  semestre: 2.2,
-  tendenciaCiclo: 0.8,
-  yoy: { pbi: 2.0, consPriv: 0.4, consPub: -4.1, fbcf: -11.1, x: 13.7, m: -8.6 },
-  qoq: { pbi: -0.6, consPriv: -2.4, consPub: -2.3, fbcf: -0.8, x: 2.5, m: -3.5 },
+  period: 'Q3 26',
+  released: '2026-12-16',
+  semestre: 1.0,
+  tendenciaCiclo: -0.2,
+  yoy: { pbi: -1.3, consPriv: -0.8, consPub: -3.9, fbcf: -11.3, x: 1.2, m: -6.9 },
+  qoq: { pbi: -1.6, consPriv: 0.9, consPub: 0.2, fbcf: -4.1, x: -3.0, m: 0.1 },
 };
 
 export const pbiQoqData = [
-  { quarter: 'II-25', pbi: 0.3, consumoPriv: 1.8, fbcf: -1.5 },
-  { quarter: 'III-25', pbi: 0.3, consumoPriv: 0.4, fbcf: -4.8 },
-  { quarter: 'IV-25', pbi: 1.1, consumoPriv: 0.9, fbcf: -3.5 },
-  { quarter: 'I-26', pbi: 0.7, consumoPriv: 0.5, fbcf: -2.3 },
-  { quarter: 'II-26', pbi: -0.6, consumoPriv: -2.4, fbcf: -0.8 },
+  // Variación trimestral desestacionalizada, serie vigente INDEC 16/12/2026.
+  { quarter: 'III-25', pbi: 0.9, consumoPriv: 0.6, fbcf: -3.9 },
+  { quarter: 'IV-25', pbi: 0.7, consumoPriv: 0.8, fbcf: -3.5 },
+  { quarter: 'I-26', pbi: 0.7, consumoPriv: 0.3, fbcf: -2.5 },
+  { quarter: 'II-26', pbi: -1.0, consumoPriv: -2.5, fbcf: -1.8 },
+  { quarter: 'III-26', pbi: -1.6, consumoPriv: 0.9, fbcf: -4.1 },
 ];
 
 // PIB por sector — Variación interanual (%)
-// Fuente: INDEC — PIB Q2 2026 (17/09/2026)
+// Fuente: INDEC — PIB Q3 2026 (16/12/2026)
 export const sectorData = [
-  { sector: 'Pesca', value: 44.7, color: '#10B981' },
-  { sector: 'Minería', value: 16.4, color: '#B02E19' },
-  { sector: 'Agro', value: 6.9, color: '#22C55E' },
-  { sector: 'Industria', value: -2.1, color: '#0099FF' },
-  { sector: 'Adm. pública', value: -1.4, color: '#0070C2' },
-  { sector: 'Otros servicios', value: -0.9, color: '#F28C7A' },
+  { sector: 'Pesca', value: 10.5, color: '#10B981' },
+  { sector: 'Minería', value: 10.3, color: '#B02E19' },
+  { sector: 'Agro', value: -0.1, color: '#22C55E' },
+  { sector: 'Industria', value: -3.7, color: '#0099FF' },
+  { sector: 'Adm. pública', value: -1.7, color: '#0070C2' },
+  { sector: 'Otros servicios', value: -1.2, color: '#F28C7A' },
 ];
 // Resultado Fiscal (% del PIB) — acumulado 12 meses
 // Fuente: MECON + UBA IIEP (serie 12m comparable, excl. privatizaciones hidro)
@@ -433,7 +436,8 @@ export const consumoPrivadoData: Array<{
   { quarter: 'III-25',value: 102.5, etapa: 'lla' },
   { quarter: 'IV-25', value: 102.6, etapa: 'lla' },
   { quarter: 'I-26',  value: 103.4, etapa: 'lla' },   // INDEC Q1-26
-  { quarter: 'II-26', value: 100.9, etapa: 'lla' },  // INDEC Q2-26: −2,4% trim. desest. (103.4×0,976)
+  { quarter: 'II-26', value: 100.8, etapa: 'lla' },  // INDEC 16/12/2026 (revisado): −2,5% trim. desest. (103.4×0,9745)
+  { quarter: 'III-26', value: 101.6, etapa: 'lla' }, // INDEC 16/12/2026: +0,9% trim. desest. (100.8×1,0086)
 ];
 
 // ============================================================
@@ -484,7 +488,8 @@ export const pbiDesestacionalizadoData: Array<{
   { quarter: 'III-25',value: 101.5, etapa: 'lla' },
   { quarter: 'IV-25', value: 102.4, etapa: 'lla' },
   { quarter: 'I-26',  value: 103.1, etapa: 'lla' },   // INDEC Q1-26: +0,7% trim. desest.
-  { quarter: 'II-26', value: 102.5, etapa: 'lla' },  // INDEC 17/09/2026: −0,6% trim. desest. · +2,0% i.a.
+  { quarter: 'II-26', value: 102.1, etapa: 'lla' },  // INDEC 16/12/2026 (revisado): −1,0% trim. desest. · +1,9% i.a. (103.1×0,9905)
+  { quarter: 'III-26', value: 100.5, etapa: 'lla' }, // INDEC 16/12/2026: −1,6% trim. desest. · −1,3% i.a. (102.1×0,9844)
 ];
 
 // ============================================================
