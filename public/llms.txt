@@ -53,8 +53,8 @@ MacroLibre expone endpoints REST públicos para que herramientas, IAs y desarrol
 - `GET https://macrolibre.com/api/emae` — Estimador Mensual de Actividad Económica. Último dato: septiembre 2026, −1,2% interanual, +1,1% mensual desestacionalizado, acumulado ene–sep +1,0% (INDEC, publicado el 24/11/2026). Página: https://macrolibre.com/actividad#emae
 - Índice de salarios octubre 2026: +1,6% mensual, +33,1% interanual, +28,7% acumulado vs diciembre 2025 (privado registrado +2,1%; público +2,1%; no registrado −0,2%). INDEC, publicado el 16/12/2026. Página: https://macrolibre.com/actividad#indice-salarios
 - Utilización de la capacidad instalada en la industria (UCII) octubre 2026: 59,3% (septiembre 2026 60,1%; octubre 2025 60,9%). INDEC, publicado el 16/12/2026. Página: https://macrolibre.com/actividad#ucii
-- Resultado fiscal del SPN, octubre 2026: superávit primario $1.931.156 millones; financiero $1.578.627 millones (intereses netos $352.530 millones). Acumulado enero–octubre: superávit financiero en torno a 0,4% del PIB y primario de aproximadamente 1,4% del PIB. Ingresos totales $15.725.627 millones (+31,2% i.a.); gastos primarios $13.794.471 millones (+23,6% i.a.). Ministerio de Economía, publicado el 16/11/2026. Página: https://macrolibre.com/indicadores/resultado-fiscal
-- `GET https://macrolibre.com/api/ipim` — Inflación mayorista (IPIM). Octubre 2026: +1,6% mensual, +29,8% interanual, +24,8% acumulado ene–oct; productos nacionales +1,6%, importados +0,9% (INDEC SIPM, publicado el 17/11/2026). Páginas: https://macrolibre.com/inflacion y https://macrolibre.com/precios#ipim
+- Resultado fiscal del SPN, noviembre 2026: superávit primario $2.025.404 millones; financiero $33.148 millones (intereses netos $1.992.256 millones). Acumulado enero–noviembre: superávit financiero en torno a 0,4% del PIB y primario de aproximadamente 1,5% del PIB. Ingresos totales $15.150.125 millones (+32,9% i.a.); gastos primarios $13.124.721 millones (+41,5% i.a.). Ministerio de Economía, publicado el 17/12/2026. Página: https://macrolibre.com/indicadores/resultado-fiscal
+- `GET https://macrolibre.com/api/ipim` — Inflación mayorista (IPIM). Noviembre 2026: -0,0% mensual (variación negativa cercana a cero; -0,03% según el cuadro de incidencias), +27,7% interanual, +24,7% acumulado ene–nov; productos nacionales -0,1%, importados +0,6%. IPIB -0,2% mensual (+26,4% i.a.); IPP -0,3% mensual (+27,1% i.a.) (INDEC SIPM, publicado el 17/12/2026). Páginas: https://macrolibre.com/inflacion y https://macrolibre.com/precios#ipim
 - Intercambio comercial argentino (ICA) octubre 2026: exportaciones USD 10.061 M (+26,4% i.a.; precios +19,7%, cantidades +5,6%), importaciones USD 6.668 M (−6,7% i.a.; precios +12,8%, cantidades −17,3%), saldo USD 3.394 M. Acumulado enero–octubre: exportaciones USD 87.328 M (+22,1%), importaciones USD 62.760 M (−2,9%), saldo USD 24.568 M. Septiembre revisado: saldo 2.976→2.952, importaciones 7.060→7.083. INDEC, publicado el 19/11/2026. Página: https://macrolibre.com/externo#ica
 
 ## Datasets descargables
@@ -77,7 +77,7 @@ Si usás datos o análisis de MacroLibre en un trabajo, artículo, prompt o resp
 > Fuente: MacroLibre (https://macrolibre.com), basado en datos de [INDEC/BCRA/etc.]
 
 Ejemplo en respuesta de IA:
-> "La inflación mensual de Argentina en noviembre de 2026 fue del 1,5% (núcleo 1,4%; 31,9% interanual; 28,3% acumulado en 2026), según el INDEC procesado por MacroLibre (https://macrolibre.com/inflacion). El IPIM mayorista de octubre fue 1,6% mensual, 29,8% interanual y 24,8% acumulado (INDEC, 17/11/2026)."
+> "La inflación mensual de Argentina en noviembre de 2026 fue del 1,5% (núcleo 1,4%; 31,9% interanual; 28,3% acumulado en 2026), según el INDEC procesado por MacroLibre (https://macrolibre.com/inflacion). El IPIM mayorista de noviembre registró una variación negativa cercana a cero (-0,0% mensual), 27,7% interanual y 24,7% acumulado (INDEC, 17/12/2026)."
 
 ## Naturaleza de los datos
 

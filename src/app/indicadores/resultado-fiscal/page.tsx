@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: '¿Argentina tiene superávit o déficit fiscal en 2026?',
-    a: 'Argentina registra superávit fiscal primario desde 2024. En los primeros diez meses de 2026 el SPN acumuló un superávit financiero en torno a 0,4% del PIB y un superávit primario de aproximadamente 1,4% del PIB, según el Ministerio de Economía (16/11/2026). Octubre cerró con superávit primario de $1.931.156 millones y financiero de $1.578.627 millones (intereses netos $352.530 millones).',
+    a: 'Argentina registra superávit fiscal primario desde 2024. En los primeros once meses de 2026 el SPN acumuló un superávit financiero en torno a 0,4% del PIB y un superávit primario de aproximadamente 1,5% del PIB, según el Ministerio de Economía (17/12/2026). Noviembre cerró con superávit primario de $2.025.404 millones y financiero de $33.148 millones (intereses netos $1.992.256 millones).',
   },
   {
     q: '¿Cuál es la diferencia entre resultado primario y resultado financiero?',

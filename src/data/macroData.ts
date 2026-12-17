@@ -73,12 +73,12 @@ export const kpiCards: KPICard[] = [
   {
     id: 'superavit',
     title: 'Superávit Primario',
-    value: '1.1%',
-    change: 0.2,
-    changeLabel: 'Ene–Ago 26 (% PIB) · financiero 0,2%',
+    value: '1.5%',
+    change: 0.4,
+    changeLabel: 'Ene–Nov 26 (% PIB, aprox.) · financiero ≈ 0,4% · MECON 17/12/2026',
     unit: '% PIB',
     icon: '✅',
-    updatedAt: 'Ago 26',
+    updatedAt: 'Nov 26',
     source: 'MECON',
   },
   {
@@ -203,8 +203,15 @@ export const fiscalNominalData = [
   // https://www.argentina.gob.ar/noticias/en-octubre-el-sector-publico-nacional-volvio-registrar-superavit-financiero-1578627-0
   // Base caja (xlsx): valores redondeados al millón, como en la noticia (primario 1.931.156,3; financiero 1.578.626,8; intereses netos 352.529,5)
   // Acum. ene–oct: financiero en torno a 0,4% del PIB · primario de aproximadamente 1,4% del PIB
-  // No se carga Sep 26: no figura en la noticia ni en la base caja de octubre.
+  // Sep 26 — hoja «Mensualizacion» del xlsx oficial publicado el 17/12/2026 (imig_noviembre_2026-12.xlsx):
+  // primario 1.427.640,0; financiero 977.173,4; intereses netos 450.466,6. Oct 26 sin revisión en ese archivo.
+  { period: 'Sep 26', primario:  1427640, financiero:   977173, intereses:  450467 },
   { period: 'Oct 26', primario:  1931156, financiero:  1578627, intereses:  352530 },
+  // Nov 26 — Ministerio de Economía, Secretaría de Hacienda, publicado el 17/12/2026
+  // https://www.argentina.gob.ar/noticias/en-noviembre-el-sector-publico-nacional-continuo-registrando-superavit-financiero-33148
+  // Base caja (xlsx): primario 2.025.403,6; financiero 33.147,6; intereses netos 1.992.256,0
+  // Acum. ene–nov: financiero en torno a 0,4% del PIB · primario de aproximadamente 1,5% del PIB
+  { period: 'Nov 26', primario:  2025404, financiero:    33148, intereses: 1992256 },
 ];
 
 // Composición del gasto primario — variación interanual real (agosto 2026)
@@ -384,6 +391,7 @@ export const inflacionMayoristaData = [
   { date: 'Ago 26', mensual: 2.1, interanual: 29.8 },       // INDEC 16/09/2026 · acum. ene–ago 19,1%
   { date: 'Sep 26', mensual: 3.2, interanual: 29.2 },       // INDEC SIPM 16/10/2026 · acum. ene–sep 22,8%
   { date: 'Oct 26', mensual: 1.6, interanual: 29.8 },       // INDEC SIPM 17/11/2026 · acum. ene–oct 24,8% · nac. 1,6% · imp. 0,9%
+  { date: 'Nov 26', mensual: -0.03, interanual: 27.7 },     // INDEC SIPM 17/12/2026 · cuadro 1: -0,0% («variación negativa cercana a cero»); -0,03 = cuadro 5 (incidencia del nivel general) · acum. ene–nov 24,7% · nac. -0,1% · imp. 0,6%
 ];
 // ============================================================
 // Consumo Privado — Serie desestacionalizada (Base I-17 = 100)

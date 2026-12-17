@@ -8,7 +8,7 @@ import { indec, num } from '@/data/indec';
 
 export const metadata = {
   title: 'Inflación Argentina en tiempo real — IPC, IPIM y REM',
-  description: 'IPC noviembre 2026: 1,5% mensual · núcleo 1,4% · 31,9% interanual · 28,3% acumulado. IPIM octubre 1,6% · 29,8% i.a. · 24,8% acum. REM del BCRA. Datos INDEC.',
+  description: 'IPC noviembre 2026: 1,5% mensual · núcleo 1,4% · 31,9% interanual · 28,3% acumulado. IPIM noviembre -0,0% · 27,7% i.a. · 24,7% acum. REM del BCRA. Datos INDEC.',
   alternates: { canonical: 'https://macrolibre.com/inflacion' },
 };
 
