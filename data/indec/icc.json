@@ -2,17 +2,17 @@
   "_nota": "El sitio no tiene sección que muestre el ICC. Valores cargados solo desde el informe técnico del INDEC. Una sección de visualización requiere el ok de Santo.",
   "fuente": "INDEC",
   "servicio": null,
-  "informe": "Índice del costo de la construcción en el Gran Buenos Aires (ICC). Octubre de 2026",
-  "url": "https://www.indec.gob.ar/uploads/informesdeprensa/icc_11_266E108A19A1.pdf",
-  "fechaPublicacion": "2026-11-17",
-  "ultimoPeriodo": "202610",
+  "informe": "Índice del costo de la construcción en el Gran Buenos Aires (ICC). Noviembre de 2026",
+  "url": "https://www.indec.gob.ar/uploads/informesdeprensa/icc_12_262DC0E6ECE2.pdf",
+  "fechaPublicacion": "2026-12-17",
+  "ultimoPeriodo": "202611",
   "alcance": "Gran Buenos Aires",
   "punto": {
-    "periodo": "202610",
-    "date": "Oct 26",
-    "nivelGeneral": { "mensual": 1.7, "interanual": 31.9, "acumulado": 26.5 },
-    "materiales": { "mensual": 1.5, "interanual": 22.2, "acumulado": 18.5 },
-    "manoDeObra": { "mensual": 1.8, "interanual": 40.6, "acumulado": 33.1 },
-    "gastosGenerales": { "mensual": 1.8, "interanual": 33.6, "acumulado": 29.5 }
+    "periodo": "202611",
+    "date": "Nov 26",
+    "nivelGeneral": { "mensual": 2.1, "interanual": 30.9, "acumulado": 29.0 },
+    "materiales": { "mensual": 2.2, "interanual": 23.1, "acumulado": 21.2 },
+    "manoDeObra": { "mensual": 1.8, "interanual": 36.9, "acumulado": 35.0 },
+    "gastosGenerales": { "mensual": 3.3, "interanual": 35.8, "acumulado": 34.0 }
   }
 }

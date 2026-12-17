@@ -2,47 +2,47 @@
   "_nota": "La canasta de crianza no se muestra aún en el sitio. Valores cargados solo desde el informe técnico del INDEC. Una sección de visualización requiere el ok de Santo.",
   "fuente": "INDEC",
   "servicio": null,
-  "informe": "Valorización mensual de la canasta de crianza de la primera infancia, la niñez y la adolescencia. Octubre de 2026",
-  "url": "https://www.indec.gob.ar/uploads/informesdeprensa/canasta_crianza_11_26F9D722BE15.pdf",
-  "fechaPublicacion": "2026-11-16",
-  "ultimoPeriodo": "202610",
+  "informe": "Valorización mensual de la canasta de crianza de la primera infancia, la niñez y la adolescencia. Noviembre de 2026",
+  "url": "https://www.indec.gob.ar/uploads/informesdeprensa/canasta_crianza_12_26B2DA89B3C7.pdf",
+  "fechaPublicacion": "2026-12-17",
+  "ultimoPeriodo": "202611",
   "unidad": "pesos",
   "tramos": [
     {
       "id": "menor-1",
       "label": "Menor de 1 año",
-      "total": 591320,
-      "bienesYServicios": 191424,
-      "cuidado": 399896,
+      "total": 602230,
+      "bienesYServicios": 192231,
+      "cuidado": 409999,
       "horasCuidado": 147,
-      "costoPorHora": 2720
+      "costoPorHora": 2789
     },
     {
       "id": "1-a-3",
       "label": "1 a 3 años",
-      "total": 704198,
-      "bienesYServicios": 247173,
-      "cuidado": 457024,
+      "total": 716786,
+      "bienesYServicios": 248216,
+      "cuidado": 468570,
       "horasCuidado": 168,
-      "costoPorHora": 2720
+      "costoPorHora": 2789
     },
     {
       "id": "4-a-5",
       "label": "4 a 5 años",
-      "total": 600445,
-      "bienesYServicios": 314805,
-      "cuidado": 285640,
+      "total": 608989,
+      "bienesYServicios": 316132,
+      "cuidado": 292856,
       "horasCuidado": 105,
-      "costoPorHora": 2720
+      "costoPorHora": 2789
     },
     {
       "id": "6-a-12",
       "label": "6 a 12 años",
-      "total": 754869,
-      "bienesYServicios": 390516,
-      "cuidado": 364353,
+      "total": 765721,
+      "bienesYServicios": 392164,
+      "cuidado": 373557,
       "horasCuidado": 84,
-      "costoPorHora": 4338
+      "costoPorHora": 4447
     }
   ],
   "serie": [
@@ -149,6 +149,14 @@
       "de1a3": { "bienesYServicios": 247173, "cuidado": 457024, "total": 704198 },
       "de4a5": { "bienesYServicios": 314805, "cuidado": 285640, "total": 600445 },
       "de6a12": { "bienesYServicios": 390516, "cuidado": 364353, "total": 754869 }
+    },
+    {
+      "periodo": "202611",
+      "date": "Nov 26",
+      "menor1": { "bienesYServicios": 192231, "cuidado": 409999, "total": 602230 },
+      "de1a3": { "bienesYServicios": 248216, "cuidado": 468570, "total": 716786 },
+      "de4a5": { "bienesYServicios": 316132, "cuidado": 292856, "total": 608989 },
+      "de6a12": { "bienesYServicios": 392164, "cuidado": 373557, "total": 765721 }
     }
   ]
 }
