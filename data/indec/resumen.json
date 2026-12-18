@@ -2457,8 +2457,8 @@
   "fuente": "INDEC — API de datos (api.indec.gob.ar)",
   "servicio": "mercado_trabajo_eph",
   "fechaConsulta": "2026-11-02T21:59:02.697Z",
-  "ultimoPeriodo": "20262T",
-  "fechaPublicacion": null,
+  "ultimoPeriodo": "20263T",
+  "fechaPublicacion": "2026-12-18",
   "serie": [
    {
     "periodo": "20162T",
@@ -2909,6 +2909,17 @@
     "subocupacion": 11.5,
     "empleoFormal": 24.7,
     "empleoInformal": 20.2,
+    "observaciones": "Dato provisorio"
+   },
+   {
+    "periodo": "20263T",
+    "period": "3T-26",
+    "actividad": 48.6,
+    "empleo": 44.6,
+    "desocupacion": 8.3,
+    "subocupacion": 11.5,
+    "empleoFormal": 24.9,
+    "empleoInformal": 19.7,
     "observaciones": "Dato provisorio"
    }
   ]

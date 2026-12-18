@@ -21,7 +21,7 @@ export default function ExternoPage() {
   return (
     <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14">
       <h1 className="mb-6 font-display text-[26px] sm:text-[30px] leading-tight text-[var(--fg-0)]">
-        ICA octubre 2026: saldo comercial USD 3.394 M (INDEC)
+        ICA noviembre 2026: saldo comercial USD 3.259 M (INDEC)
       </h1>
       <SectionHeader
         id="externo"
@@ -32,23 +32,23 @@ export default function ExternoPage() {
       <div className="space-y-6">
         <div id="ica" className="scroll-mt-24">
           <p className="mb-3 text-[13px] text-[var(--fg-1)]">
-            Balanza comercial de octubre 2026: superávit de USD 3.394 M (INDEC, publicado el 19/11/2026)
+            Balanza comercial de noviembre 2026: superávit de USD 3.259 M (INDEC, publicado el 18/12/2026)
           </p>
           <p className="-mt-2 mb-3 text-[12px] text-[var(--fg-2)]">
-            Exportaciones USD 10.061 M (+26,4% i.a.; precios +19,7%, cantidades +5,6%), importaciones USD 6.668 M (−6,7% i.a.; precios +12,8%, cantidades −17,3%), intercambio USD 16.729 M (+10,7% i.a.).
+            Exportaciones USD 9.202 M (+13,1% i.a.; precios +24,1%, cantidades −8,8%), importaciones USD 5.943 M (+6,2% i.a.; precios +8,0%, cantidades −1,8%), intercambio USD 15.145 M (+10,3% i.a.). Dato provisorio: el 17,4% de la documentación aduanera de exportaciones de noviembre estaba pendiente al cierre del informe.
           </p>
           <p className="mb-3 text-[13px] text-[var(--fg-1)]">
-            En el acumulado enero–octubre de 2026, las exportaciones alcanzaron USD 87.328 M (+22,1% i.a.), las importaciones USD 62.760 M (−2,9% i.a.) y el saldo comercial USD 24.568 M, según el Intercambio comercial argentino del INDEC (publicado el 19/11/2026).
+            En el acumulado enero–noviembre de 2026, las exportaciones alcanzaron USD 96.586 M (+21,3% i.a.), las importaciones USD 68.710 M (−2,2% i.a.) y el saldo comercial USD 27.876 M, según el Intercambio comercial argentino del INDEC (publicado el 18/12/2026).
           </p>
           <p className="-mt-2 mb-3 text-[12px] text-[var(--fg-2)]">
-            En octubre, la serie desestacionalizada de las exportaciones subió 2,7% mensual y la de las importaciones, 1,5%. Combustibles y energía: exportaciones USD 1.734 M (+93,9% i.a.); importaciones de combustibles y lubricantes USD 134 M (−33,2% i.a.). Los términos del intercambio mejoraron 6,1% interanual. Fuente:{' '}
-            <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ica_11_262BEEC7410A.pdf" className="underline" rel="noopener" target="_blank">INDEC, Intercambio comercial argentino (bienes), octubre 2026</a> (publicado el 19/11/2026).
+            En noviembre, la serie desestacionalizada de las exportaciones cayó 4,3% mensual y la de las importaciones, 0,6%. Combustibles y energía: exportaciones USD 1.918 M (+88,3% i.a.); importaciones de combustibles y lubricantes USD 139 M (−6,7% i.a.). Los términos del intercambio mejoraron 14,9% interanual. Fuente:{' '}
+            <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ica_12_264501AB5F85.pdf" className="underline" rel="noopener" target="_blank">INDEC, Intercambio comercial argentino (bienes), noviembre 2026</a> (publicado el 18/12/2026).
           </p>
           <p className="mb-3 text-[13px] text-[var(--fg-1)]">
-            Revisión de septiembre 2026: el saldo mensual pasó de USD 2.976 M a 2.952 M, porque las importaciones se corrigieron de 7.060 a 7.083 (la variación interanual de las importaciones quedó en −1,5%; las exportaciones se mantuvieron en USD 10.036 M, +23,5% i.a.).
+            Revisión de octubre 2026: el saldo mensual pasó de USD 3.394 M a 3.443 M; las exportaciones se corrigieron de 10.061 a 10.118 (+27,1% i.a.) y las importaciones, de 6.668 a 6.675 (−6,6% i.a.).
           </p>
           <p className="-mt-2 mb-3 text-[12px] text-[var(--fg-2)]">
-            En el acumulado enero–septiembre, las importaciones pasaron de USD 56.069 M a 56.092 M (−2,4% i.a.) y el saldo de 21.198 a 21.174; las exportaciones no cambiaron (USD 77.267 M, +21,6% i.a.).
+            En el acumulado enero–octubre, las exportaciones pasaron de USD 87.328 M a 87.385 M (+22,2% i.a.), las importaciones de 62.760 a 62.767 (−2,9% i.a.) y el saldo de 24.568 a 24.618. Los meses de enero a septiembre de 2026 no cambiaron respecto del informe anterior.
           </p>
           <p className="mb-3 text-[13px] text-[var(--fg-1)]">
             En el tercer trimestre de 2026, los precios de exportación subieron 15,2% interanual y los de importación 10,5%, por lo que los términos del intercambio mejoraron 4,2%, según el INDEC (publicado el 03/11/2026).
