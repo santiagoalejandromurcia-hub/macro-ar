@@ -21,7 +21,7 @@ export default function TradeChart() {
   return (
     <ChartCard
       title="Balanza Comercial"
-      subtitle={isLive ? `Exp. vs Imp. (USD M) · Actualizado ${updatedAt} · INDEC` : 'USD M · Oct-26 +3.394 · ene–oct +24.568 · INDEC ICA 19/11'}
+      subtitle={isLive ? `Exp. vs Imp. (USD M) · Actualizado ${updatedAt} · INDEC` : 'USD M · Nov-26 +3.259 · ene–nov +27.876 · INDEC ICA 18/12'}
       isLive={isLive}
       periods={[...MONTHLY_PERIODS]}
       selectedPeriod={period}
