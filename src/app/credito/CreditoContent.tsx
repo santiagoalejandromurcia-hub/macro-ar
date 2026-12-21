@@ -10,6 +10,7 @@ import {
   CREDITO_FUENTE,
   creditoStockMensual,
   MORA_OFICIAL,
+  MORA_ULTIMO,
   MORA_FINTECH,
   MORA_SERIE,
   LINEAS_PRESTAMO,
@@ -49,7 +50,7 @@ export default function CreditoContent() {
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
         <Kpi label="Stock (último)" value={live.stock ? `${(live.stock.valor / 1e6).toFixed(1)} Bn` : '—'} hint={live.stock ? `ARS · ${live.stock.fecha}` : 'BCRA var 26'} />
         <Kpi label="Crédito USD" value={live.usd ? `USD ${(live.usd.valor / 1000).toFixed(1)} mil M` : '—'} hint={live.usd?.fecha ?? 'var 125'} />
-        <Kpi label="Mora sistema" value={`${MORA_OFICIAL.total}%`} hint={`Familias ${MORA_OFICIAL.familias}% · jun-26`} />
+        <Kpi label="Mora sistema" value={`${MORA_ULTIMO.total}%`} hint={`Familias ${MORA_ULTIMO.familias}% · Empresas ${MORA_ULTIMO.empresas}% · oct-26`} />
         <Kpi label="Crédito / PBI" value={`${MORA_OFICIAL.creditoPibTotal}%`} hint={`Pesos ${MORA_OFICIAL.creditoPibPesos}% · jun-26`} />
       </div>
 
@@ -68,7 +69,7 @@ export default function CreditoContent() {
       <button type="button" className="text-[11px] font-mono text-[var(--fg-3)] hover:text-[var(--celeste)] cursor-pointer" onClick={() => downloadCSV(creditoStockMensual as unknown as Record<string, unknown>[], 'credito-real')}>CSV ↓ crédito real</button>
       <SeriesAsOf label="IPC deflactor" asOf="2026-08" note="Sep usa IPC ago hasta que salga el dato" />
 
-      <SectorChartCard title="Irregularidad / mora" subtitle="Oficial BCRA jun-26. Puntos intermedios de prensa/CENDEU marcados como no-oficiales." fuente={MORA_OFICIAL.source}>
+      <SectorChartCard title="Irregularidad / mora" subtitle="Oficial BCRA, Informe sobre Bancos octubre 2026 (publicado el 18/12/2026). Puntos intermedios de prensa/CENDEU marcados como no-oficiales." fuente={MORA_ULTIMO.source}>
         <ResponsiveContainer width="100%" height={300}>
           <LineChart data={MORA_SERIE}>
             <CartesianGrid strokeDasharray="3 3" stroke="var(--line-1)" />
@@ -112,13 +113,14 @@ export default function CreditoContent() {
               </tr>
             </thead>
             <tbody>
-              <tr className="border-t border-[var(--line-1)]"><td className="py-2">Sistema financiero</td><td className="text-right">{MORA_OFICIAL.total}%</td><td className="text-right text-[var(--fg-3)]">jun-26 oficial</td></tr>
-              <tr className="border-t border-[var(--line-1)]"><td className="py-2">Familias</td><td className="text-right">{MORA_OFICIAL.familias}%</td><td className="text-right text-[var(--fg-3)]">jun-26 oficial</td></tr>
-              <tr className="border-t border-[var(--line-1)]"><td className="py-2">Empresas</td><td className="text-right">{MORA_OFICIAL.empresas}%</td><td className="text-right text-[var(--fg-3)]">jun-26 oficial</td></tr>
+              <tr className="border-t border-[var(--line-1)]"><td className="py-2">Sistema financiero</td><td className="text-right">{MORA_ULTIMO.total}%</td><td className="text-right text-[var(--fg-3)]">oct-26 oficial</td></tr>
+              <tr className="border-t border-[var(--line-1)]"><td className="py-2">Familias</td><td className="text-right">{MORA_ULTIMO.familias}%</td><td className="text-right text-[var(--fg-3)]">oct-26 oficial</td></tr>
+              <tr className="border-t border-[var(--line-1)]"><td className="py-2">Empresas</td><td className="text-right">{MORA_ULTIMO.empresas}%</td><td className="text-right text-[var(--fg-3)]">oct-26 oficial</td></tr>
               <tr className="border-t border-[var(--line-1)]"><td className="py-2">PNFC / fintech</td><td className="text-right">{MORA_FINTECH.irregularPnfc}%</td><td className="text-right text-[var(--fg-3)]">{MORA_FINTECH.corte}</td></tr>
             </tbody>
           </table>
-          <p className="text-[11px] text-[var(--fg-3)] mt-3">{MORA_FINTECH.note}</p>
+          <p className="text-[11px] text-[var(--fg-3)] mt-3">{MORA_ULTIMO.note}</p>
+          <p className="text-[11px] text-[var(--fg-3)] mt-1">{MORA_FINTECH.note}</p>
         </div>
       </div>
     </div>
