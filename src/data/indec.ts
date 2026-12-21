@@ -31,8 +31,10 @@ export function fuenteIndec(s: { ultimoPeriodo: string | null; fechaPublicacion:
 /** Número con coma decimal (es-AR). null → null (la celda se oculta). */
 export function num(v: number | null | undefined, dec = 1, signo = false): string | null {
   if (v == null || !Number.isFinite(v)) return null;
-  const s = v.toLocaleString('es-AR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-  return signo && v > 0 ? `+${s}` : s.replace('-', '−');
+  // Un valor que redondea a cero se muestra sin signo (p. ej. EMAE oct-26 s.e. −0,04 → «0,0», como publica el INDEC).
+  const x = Number(v.toFixed(dec)) === 0 ? 0 : v;
+  const s = x.toLocaleString('es-AR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  return signo && x > 0 ? `+${s}` : s.replace('-', '−');
 }
 
 export const emaeUltimo = indec.emae.serie[indec.emae.serie.length - 1];
