@@ -3,7 +3,7 @@
 export const ACTUALIZADO_AL = '2026-09-17';
 
 export const CREDITO_FUENTE =
-  'BCRA API v4 var 26/117/125 (saldos) · Informe de Bancos jun-26 (irregularidad)';
+  'BCRA API v4 var 26/117/125 (saldos) · Informe sobre Bancos oct-26 (irregularidad)';
 
 /** IPC nivel general, Ago-26 = 100. Reconstruido con variaciones mensuales INDEC. */
 export const IPC_INDEX_AGO26: Record<string, number> = {
@@ -56,11 +56,32 @@ export const MORA_FINTECH = {
   note: 'Irregularidad total de la cartera PNFC (mora >90 días, CENDEU). 30% en julio de 2026 (+5,3 p.p. vs enero) y se estabilizó en 30% en agosto. No comparable 1:1 con el 7,6% bancario.',
 };
 
+/**
+ * Informe sobre Bancos BCRA — octubre 2026 (publicado el 18/12/2026).
+ * Cotejado contra los PDFs de jul, ago, sep y oct-26 y el anexo estadístico
+ * (informe-bancos-anexo.xlsx, hoja "Calidad de Cartera (por líneas)").
+ * Crédito/PBI: el Informe sobre Bancos no publica ese ratio; se mantiene el último valor cargado (jun-26).
+ */
+export const MORA_ULTIMO = {
+  asOf: '2026-10',
+  released: '2026-12-18',
+  source: 'BCRA, Informe sobre Bancos octubre 2026, publicado el 18/12/2026',
+  total: 7.28,
+  familias: 11.71,
+  empresas: 3.88,
+  note:
+    'En octubre de 2026 persistieron los traspasos de financiaciones irregulares a partidas fuera de balance, así como el incremento de las refinanciaciones de deuda (BCRA, Informe sobre Bancos octubre 2026).',
+};
+
 export const MORA_SERIE: { mes: string; total: number | null; familias: number | null; empresas: number | null; oficial: boolean }[] = [
   { mes: 'Oct 24', total: 1.5, familias: 2.5, empresas: 0.7, oficial: false },
   { mes: 'Abr 26', total: 7.3, familias: 12.1, empresas: null, oficial: true },
   { mes: 'May 26', total: 7.7, familias: 12.8, empresas: 3.5, oficial: false },
   { mes: 'Jun 26', total: 7.6, familias: 12.8, empresas: 3.5, oficial: true },
+  { mes: 'Jul 26', total: 7.7, familias: 12.9, empresas: 3.6, oficial: true },
+  { mes: 'Ago 26', total: 7.75, familias: 12.81, empresas: 3.8, oficial: true },
+  { mes: 'Sep 26', total: 7.5, familias: 12.2, empresas: 3.82, oficial: true },
+  { mes: 'Oct 26', total: 7.28, familias: 11.71, empresas: 3.88, oficial: true },
 ];
 
 export const LINEAS_PRESTAMO = [
