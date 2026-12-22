@@ -46,13 +46,13 @@ export default function DolaresContent() {
 
   return (
     <div className="space-y-8">
-      <StaleBanner asOf={ACTUALIZADO_AL} maxDays={45} label="CC y servicios = Q1 INDEC" />
+      <StaleBanner asOf={ACTUALIZADO_AL} maxDays={45} label="CC y componentes = 3T 2026 INDEC" />
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
         <Kpi label="Reservas brutas" value={live.reservas ? `${Math.round(live.reservas.valor).toLocaleString('es-AR')}` : '—'} hint={live.reservas ? `USD M · ${live.reservas.fecha}` : 'BCRA var 1'} />
         <Kpi label="MULC (último)" value={live.mulc?.usdM != null ? `${live.mulc.usdM > 0 ? '+' : ''}${live.mulc.usdM}` : '—'} hint={live.mulc ? `${live.mulc.fecha} · var 47 / A3500` : 'flujo'} />
         <Kpi label="ITCRM" value={itcrmLast.toFixed(1)} hint={live.itcrm?.fecha ?? ITCRM_REFS.lastAsOf} />
-        <Kpi label="CC Q1-26" value={cc.usdM.toLocaleString('es-AR')} hint="USD M · INDEC" down />
+        <Kpi label={`CC ${cc.period}`} value={`${cc.usdM > 0 ? '+' : ''}${cc.usdM.toLocaleString('es-AR')}`} hint="USD M · INDEC" down={cc.usdM < 0} />
       </div>
 
       <div className="glass rounded-xl p-4 sm:p-6 text-[13px] text-[var(--fg-1)] leading-relaxed">
@@ -122,12 +122,12 @@ export default function DolaresContent() {
             </ComposedChart>
           </ResponsiveContainer>
           <p className="text-[12px] text-[var(--fg-2)] mt-3">
-            CC {cc.period}: <strong className="text-[var(--down)]">{cc.usdM.toLocaleString('es-AR')} USD M</strong>
-            {' '}(pub. {cc.released}). Bienes de la BP +{cc.bienes.toLocaleString('es-AR')} frente a servicios {cc.servicios.toLocaleString('es-AR')}.
+            CC {cc.period}: <strong className={cc.usdM < 0 ? 'text-[var(--down)]' : 'text-[var(--fg-0)]'}>{cc.usdM > 0 ? '+' : ''}{cc.usdM.toLocaleString('es-AR')} USD M</strong>
+            {' '}(pub. {cc.released}). Bienes de la BP +{cc.bienes.toLocaleString('es-AR')}, servicios {cc.servicios.toLocaleString('es-AR')}, ingreso primario {cc.ingresoPrimario.toLocaleString('es-AR')} e ingreso secundario +{cc.ingresoSecundario.toLocaleString('es-AR')}.
           </p>
         </SectorChartCard>
 
-        <SectorChartCard title="El agujero de servicios (Q1 26)" subtitle="Turismo y fletes. Lo que el superávit comercial no muestra." fuente={cc.source}>
+        <SectorChartCard title="Componentes de la cuenta corriente (3T 26)" subtitle="Bienes, servicios, ingreso primario e ingreso secundario. Balanza de pagos, INDEC." fuente={cc.source}>
           <ResponsiveContainer width="100%" height={280}>
             <BarChart data={SERVICIOS_Q1} layout="vertical" margin={{ left: 24 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="var(--line-1)" />
