@@ -12,29 +12,31 @@ export const RESERVAS_NETAS_METODO = {
 };
 
 export const CUENTA_CORRIENTE = {
-  period: 'Q1 26',
-  released: '2026-06-24',
-  usdM: -1651,
-  bienes: 6339,
-  servicios: -4028,
-  ingresoPrimario: -4676,
-  ingresoSecundario: 714,
-  source: 'INDEC Balanza de pagos Q1 2026',
-  note: 'El superávit de bienes no implica superávit de cuenta corriente. El agujero está en servicios (turismo) e ingreso primario (renta).',
+  period: '3T 26',
+  released: '2026-12-22',
+  usdM: 790,
+  bienes: 8455,
+  servicios: -2979,
+  ingresoPrimario: -5414,
+  ingresoSecundario: 728,
+  source: 'INDEC, Balanza de pagos 3T 2026 (22/12/2026)',
+  note: 'En el 3T 2026 la cuenta corriente tuvo un superávit de USD 790 M: los saldos positivos de bienes (+USD 8.455 M) y del ingreso secundario (+USD 728 M) superaron los saldos negativos del ingreso primario (−USD 5.414 M) y de servicios (−USD 2.979 M). En el 3T 2025 había sido un déficit de USD 2.100 M.',
 };
 
-/** ICA mensual — mismo corte que tradeData. */
+/** ICA mensual — mismo corte que tradeData. cc = cuenta corriente INDEC (balanza de pagos 3T 2026). */
 export const COMERCIAL_VS_CC = [
-  { period: 'Q1 25', comercial: 1060, cc: null as number | null, label: 'Q1 25' },
-  { period: 'Q1 26', comercial: 5298, cc: -1651, label: 'Q1 26' },
+  { period: 'Q1 25', comercial: 1060, cc: -5158 as number | null, label: 'Q1 25' },
+  { period: 'Q1 26', comercial: 5567, cc: -2411, label: 'Q1 26' }, // Q1 26 revisado por INDEC (antes −1.651 en la publicación de jun-26)
+  { period: 'Q2 26', comercial: 8398, cc: 2230, label: 'Q2 26' }, // Q2 26 revisado (antes +2.214)
+  { period: 'Q3 26', comercial: 7209, cc: 790, label: 'Q3 26' },
 ];
 
 export const SERVICIOS_Q1 = [
-  { rubro: 'Bienes (FOB)', usdM: 6339, note: 'X 21.916 − M 15.577' },
-  { rubro: 'Servicios', usdM: -4028, note: 'turismo + fletes; el agujero' },
-  { rubro: 'Ingreso primario', usdM: -4676, note: 'intereses, utilidades' },
-  { rubro: 'Ingreso secundario', usdM: 714, note: 'remesas netas' },
-  { rubro: 'Cuenta corriente', usdM: -1651, note: 'suma' },
+  { rubro: 'Bienes (FOB)', usdM: 8455, note: 'X 27.773 − M 19.318' },
+  { rubro: 'Servicios', usdM: -2979, note: 'X 4.895 − M 7.874' },
+  { rubro: 'Ingreso primario', usdM: -5414, note: 'intereses, utilidades' },
+  { rubro: 'Ingreso secundario', usdM: 728, note: 'transferencias netas' },
+  { rubro: 'Cuenta corriente', usdM: 790, note: 'suma' },
 ];
 
 /** ITCRM mes (último obs del mes). Base 17/12/2015=100. BCRA itcrm.txt */
