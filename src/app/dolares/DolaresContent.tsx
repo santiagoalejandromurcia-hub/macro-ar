@@ -25,6 +25,7 @@ type Live = {
   mulc?: { fecha: string; arsM: number; usdM: number | null };
   mulcHist?: { fecha: string; usdM: number }[];
   itcrm?: { fecha: string; valor: number };
+  itcrmMes?: { mes: string; valor: number }[] | null;
   tc?: { fecha: string; valor: number };
 };
 
@@ -64,7 +65,7 @@ export default function DolaresContent() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <SectorChartCard title="MULC — compras netas del BCRA" subtitle="Mensual 2026. Diario: efecto monetario var 47 / tipo de cambio mayorista var 5 (USD M)." fuente="BCRA">
+        <SectorChartCard title="MULC — compras netas del BCRA" subtitle="Mensual 2026, de junio a noviembre. USD M." fuente="BCRA">
           <ResponsiveContainer width="100%" height={280}>
             <BarChart data={MULC_MENSUAL_2026}>
               <CartesianGrid strokeDasharray="3 3" stroke="var(--line-1)" />
@@ -95,7 +96,7 @@ export default function DolaresContent() {
         fuente={ITCRM_REFS.source}
       >
         <ResponsiveContainer width="100%" height={320}>
-          <LineChart data={ITCRM_MES}>
+          <LineChart data={live.itcrm && live.itcrmMes?.length ? live.itcrmMes : ITCRM_MES}>
             <CartesianGrid strokeDasharray="3 3" stroke="var(--line-1)" />
             <XAxis dataKey="mes" tick={{ fill: 'var(--fg-3)', fontSize: 11 }} />
             <YAxis domain={[70, 130]} tick={{ fill: 'var(--fg-3)', fontSize: 11 }} />
@@ -105,7 +106,7 @@ export default function DolaresContent() {
           </LineChart>
         </ResponsiveContainer>
       </SectorChartCard>
-      <SeriesAsOf label="ITCRM" asOf={live.itcrm?.fecha ?? ITCRM_REFS.lastAsOf} />
+      <SeriesAsOf label="ITCRM" asOf={live.itcrm && live.itcrmMes?.length ? live.itcrm.fecha : ITCRM_REFS.lastAsOf} />
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <SectorChartCard title="Saldo comercial (ICA) vs cuenta corriente" subtitle="El ICA es mensual de bienes. La CC es trimestral e incluye servicios y renta." fuente="INDEC">

@@ -40,8 +40,10 @@ export const SERVICIOS_Q1 = [
 ];
 
 /** ITCRM mes (último obs del mes). Base 17/12/2015=100. BCRA itcrm.txt */
+/** Diciembre 2026: último dato disponible al 28/12/2026. */
 export const ITCRM_MES: { mes: string; valor: number }[] = [
   { mes: 'Dic 24', valor: 79.15 },
+  { mes: 'Ene 25', valor: 80.9 },
   { mes: 'Feb 25', valor: 80.39 },
   { mes: 'Mar 25', valor: 79.63 },
   { mes: 'Abr 25', valor: 85.84 },
@@ -60,15 +62,18 @@ export const ITCRM_MES: { mes: string; valor: number }[] = [
   { mes: 'May 26', valor: 83.98 },
   { mes: 'Jun 26', valor: 85.69 },
   { mes: 'Jul 26', valor: 85.31 },
-  { mes: 'Ago 26', valor: 85.87 },
-  { mes: 'Sep 26', valor: 85.82 },
+  { mes: 'Ago 26', valor: 85.32 },
+  { mes: 'Sep 26', valor: 83.45 },
+  { mes: 'Oct 26', valor: 81.12 },
+  { mes: 'Nov 26', valor: 82.48 },
+  { mes: 'Dic 26', valor: 81.53 },
 ];
 
 export const ITCRM_REFS = {
   avg2017: 88.05,
   avg2019: 121.22,
-  last: 85.82,
-  lastAsOf: '2026-09-16',
+  last: 81.5255,
+  lastAsOf: '2026-12-28',
   source: 'BCRA ITCRM (base 17/12/2015=100)',
 };
 
@@ -76,5 +81,7 @@ export const MULC_MENSUAL_2026: { mes: string; usdM: number; note?: string }[] =
   { mes: 'Jun 26', usdM: 1418, note: 'Informe Monetario BCRA' },
   { mes: 'Jul 26', usdM: 2162, note: 'prensa en base a MULC' },
   { mes: 'Ago 26', usdM: 768, note: 'BCRA / IMM ~USD 770 M' },
-  { mes: 'Sep 26', usdM: 204, note: 'acum. al 16/09 (Ámbito); mes incompleto' },
+  { mes: 'Sep 26', usdM: 474, note: 'Informe Monetario BCRA septiembre 2026' },
+  { mes: 'Oct 26', usdM: 1396, note: 'Informe Monetario BCRA octubre 2026' },
+  { mes: 'Nov 26', usdM: 518, note: 'Informe Monetario BCRA noviembre 2026' },
 ];
