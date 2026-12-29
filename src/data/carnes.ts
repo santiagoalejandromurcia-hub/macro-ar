@@ -3,6 +3,9 @@
 // ============================================================
 // Faena: MAGYP/DNCCA tablero agosto 2026 (1.011.334 cab.).
 // May-jun mensuales: Consorcio ABC / CICCRA (redondeo publicado).
+// Sep-oct: SAGyP publicado por INDEC, Estadísticas de productos industriales
+// dic-2026 (29/12/2026), en miles de cabezas, datos provisorios.
+// https://www.indec.gob.ar/ftp/cuadros/economia/epi_12_26.pdf
 // Exportaciones mensuales: último corte IPCVA/INDEC del snapshot mar-26;
 // KPI de valor usa CICCRA julio 2026 (USD 446,6 M).
 // Provincia/frigoríficos: siguen siendo acumulado ene-abr (sin tabla nueva).
@@ -12,7 +15,7 @@ export const ACTUALIZADO_AL = '2026-09-16';
 export const FAENA_FUENTE = 'SAGyP · Dirección Nacional de Control Comercial Agropecuario';
 export const EXPORT_FUENTE = 'IPCVA · INDEC (datos provisorios)';
 export const SERIES_ASOF = {
-  faena: '2026-08',
+  faena: '2026-10',
   exportKpi: '2026-07',
   exportHist: '2026-03',
   rankings: 'ene-abr 2026',
@@ -34,6 +37,8 @@ export const faenaMensual2026: FaenaMes[] = [
   { mes: 'Jun-26', cabezas: 1077000 }, // Consorcio ABC / Clarín
   { mes: 'Jul-26', cabezas: 1095097 }, // MAGYP tablero julio
   { mes: 'Ago-26', cabezas: 1011334 }, // MAGYP tablero agosto
+  { mes: 'Sep-26', cabezas: 1045000 }, // SAGyP vía INDEC EPI dic-26 (miles de cab.)
+  { mes: 'Oct-26', cabezas: 1064000 }, // SAGyP vía INDEC EPI dic-26 (miles de cab.)
 ];
 
 // ─── Faena por provincia (acumulado ene-abr 2026) ────────────
