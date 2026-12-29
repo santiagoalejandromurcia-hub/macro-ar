@@ -149,10 +149,10 @@ export const destinosExport: DestinoExport[] = [
 // ─── KPIs principales para el hero ────────────────────────────
 export const kpisCarnes = {
   faenaUltimoMes: {
-    valor: 1011334,
-    mes: 'Agosto 2026',
-    variacionMoM: -7.6, // vs julio MAGYP
-    variacionYoY: -12.9,
+    valor: 1064000,
+    mes: 'Octubre 2026',
+    variacionMoM: 1.8, // calculada con SAGyP vía INDEC EPI dic-26: 1.064 / 1.045
+    variacionYoY: -11.6, // calculada con SAGyP vía INDEC EPI dic-26: 1.064 / 1.203
   },
   exportValorUltimoMes: {
     valor: 446600, // USD miles · CICCRA julio

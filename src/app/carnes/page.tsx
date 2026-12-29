@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: '¿Cuánto se faena por mes en Argentina?',
-    a: 'En abril de 2026 se faenaron aproximadamente 960.871 cabezas bovinas, según el último informe de la SAGyP. El promedio mensual del primer cuatrimestre 2026 fue de 983.900 cabezas.',
+    a: 'En octubre de 2026 se faenaron 1.064 mil bovinos, dato provisorio de la SAGyP publicado por el INDEC en Estadísticas de productos industriales de diciembre de 2026. Entre enero y octubre de 2026, la faena vacuna fue un 10,2% menor que en igual período de 2025.',
   },
   {
     q: '¿Cuál es el principal destino de la carne argentina?',
@@ -141,9 +141,12 @@ export default function CarnesPage() {
       <section className="mt-10 glass p-5 md:p-6 text-[13px] text-[var(--fg-1)] leading-relaxed">
         <h2 className="text-[15px] font-semibold text-[var(--fg-0)] mb-3">Lo que tenés que saber</h2>
         <p className="mb-3">
-          Agosto 2026 cerró con <strong className="text-[var(--down)]">1.011.334 cabezas faenadas</strong>
-          (−12,9% interanual, −7,6% vs julio), según MAGYP/DNCCA. En enero-agosto
-          se faenaron 8,13 millones de bovinos (−9,9% i.a.).
+          En octubre de 2026 se faenaron <strong className="text-[var(--down)]">1.064 mil bovinos</strong>
+          (dato provisorio), según datos de la SAGyP publicados por el{' '}
+          <a href="https://www.indec.gob.ar/ftp/cuadros/economia/epi_12_26.pdf" className="underline">INDEC</a>.
+          Según cálculos basados en las cifras redondeadas de ese informe, la faena subió 1,8% respecto
+          de septiembre y bajó 11,6% respecto de octubre de 2025. Entre enero y octubre,
+          disminuyó 10,2% interanual, según el mismo informe.
         </p>
         <p className="mb-3">
           Las exportaciones siguen compensando: en julio CICCRA informó USD 446,6 M
