@@ -12,6 +12,7 @@ export async function GET() {
   let tc: { fecha: string; valor: number } | null = null;
   let mulc: { fecha: string; arsM: number; usdM: number | null } | null = null;
   let itcrm: { fecha: string; valor: number } | null = null;
+  let itcrmMes: { mes: string; valor: number }[] | null = null;
   const mulcHist: { fecha: string; usdM: number }[] = [];
 
   try {
@@ -86,12 +87,26 @@ export async function GET() {
       if (last) {
         liveOk.itcrm = true;
         itcrm = last;
+        const nombres = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
+        const mensual = new Map<string, number>();
+        for (const x of text.matchAll(/Date\.UTC\((\d+),(\d+),(\d+)\),([0-9.]+)/g)) {
+          const y = Number(x[1]);
+          const mo = Number(x[2]);
+          const valor = Number(x[4]);
+          if ((y > 2024 || (y === 2024 && mo === 11)) && Number.isFinite(valor)) {
+            mensual.set(`${y}-${String(mo + 1).padStart(2, '0')}`, valor);
+          }
+        }
+        itcrmMes = [...mensual.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([k, valor]) => ({
+          mes: `${nombres[Number(k.slice(5, 7)) - 1]} ${k.slice(2, 4)}`,
+          valor: Math.round(valor * 100) / 100,
+        }));
       }
     }
   } catch { /* */ }
 
   return NextResponse.json(
-    { asOf: new Date().toISOString(), liveOk, reservas, tc, mulc, mulcHist, itcrm },
+    { asOf: new Date().toISOString(), liveOk, reservas, tc, mulc, mulcHist, itcrm, itcrmMes },
     { headers: { 'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=300' } },
   );
 }
