@@ -275,7 +275,7 @@ Si a FOB le sumás el flete marítimo, obtenés el precio CFR (Cost and Freight)
       },
       {
         heading: 'Por qué importa en Argentina',
-        body: `El Estado argentino cobra las retenciones (derechos de exportación) sobre el precio FOB de cada tonelada embarcada. Si el FOB de la soja es USD 305/tn y la retención es del 33%, el productor tributa USD 100,65 por tonelada al momento de exportar.
+        body: `El Estado argentino cobra las retenciones (derechos de exportación) sobre el precio FOB de cada tonelada embarcada. Por ejemplo, si el FOB de la soja es USD 400/tn y la retención es del 23,75% (la alícuota establecida por el Decreto 423/2026 para embarques que comienzan en enero de 2027), la retención es de USD 95 por tonelada.
 
 El MAGyP publica diariamente los precios FOB de referencia para cada grano en su API pública (magyp.gob.ar). Estos valores sirven también para calcular el "precio pizarra" que reciben los productores — que es el FOB menos retenciones, gastos de comercialización y flete campo-puerto.`,
       },
@@ -283,7 +283,7 @@ El MAGyP publica diariamente los precios FOB de referencia para cada grano en su
         heading: 'Precio FOB vs. precio pizarra',
         body: `Pensá el FOB como el precio "de cabecera": lo que paga el comprador internacional puesto en el barco en Argentina. El precio pizarra es lo que efectivamente llega al productor, que es bastante menos:
 
-· Se descuentan las retenciones (33% en soja, 12% en maíz y trigo).
+· Se descuentan las retenciones. Según el Decreto 423/2026, en diciembre de 2026 son del 24% en soja y del 8,5% en maíz; para embarques que comienzan en enero de 2027 bajan al 23,75% y al 8,25%, respectivamente. La soja sigue bajando 0,25 puntos porcentuales por mes durante 2027. En el trigo son del 5,5% desde el 4 de junio de 2026.
 · Se descuentan los costos de flete campo-puerto (USD 15-30/tn según la distancia).
 · Se descuentan los gastos de comercialización (corredores, acondicionamiento, almacenaje).
 
