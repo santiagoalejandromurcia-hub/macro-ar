@@ -119,20 +119,22 @@ export const emaeData: Array<{ date: string; value: number; desest?: number; tre
 // PBI Trimestral (variación interanual % YoY)
 // Último: INDEC Informe de Avance 16/12/2026 · Q3-26 −1,3% i.a. · −1,6% s.e. · acumulado ene–sep +1,0%
 // Q2-26 revisado en el informe del 16/12/2026: +1,9% i.a. (antes +2,0%) · −1,0% s.e. (antes −0,6%).
+// Serie completa cotejada con INDEC, Oferta y demanda globales, 16/12/2026, cuadro 2.
+// https://www.indec.gob.ar/ftp/cuadros/economia/sh_oferta_demanda_12_26.xls
 export const pbiData = [
-  { quarter: 'Q1 23', yoy: 1.3 },
-  { quarter: 'Q2 23', yoy: -0.5 },
-  { quarter: 'Q3 23', yoy: -2.1 },
-  { quarter: 'Q4 23', yoy: -5.8 },
-  { quarter: 'Q1 24', yoy: -10.0 },
-  { quarter: 'Q2 24', yoy: -6.0 },
-  { quarter: 'Q3 24', yoy: 0.4 },
-  { quarter: 'Q4 24', yoy: 9.4 },
-  { quarter: 'Q1 25', yoy: 5.8 },
-  { quarter: 'Q2 25', yoy: 6.4 },
-  { quarter: 'Q3 25', yoy: 3.3 },
-  { quarter: 'Q4 25', yoy: 3.8 },
-  { quarter: 'Q1 26', yoy: 2.3 },     // INDEC 23/06/2026 · +0,7% trim. desest.
+  { quarter: 'Q1 23', yoy: 0.9 },
+  { quarter: 'Q2 23', yoy: -5.7 },
+  { quarter: 'Q3 23', yoy: -0.6 },
+  { quarter: 'Q4 23', yoy: -1.7 },
+  { quarter: 'Q1 24', yoy: -5.1 },
+  { quarter: 'Q2 24', yoy: -1.1 },
+  { quarter: 'Q3 24', yoy: -2.0 },
+  { quarter: 'Q4 24', yoy: 2.7 },
+  { quarter: 'Q1 25', yoy: 6.1 },
+  { quarter: 'Q2 25', yoy: 6.5 },
+  { quarter: 'Q3 25', yoy: 3.2 },
+  { quarter: 'Q4 25', yoy: 2.2 },
+  { quarter: 'Q1 26', yoy: 2.4 },     // INDEC 16/12/2026 (revisado) · +0,7% trim. desest.
   { quarter: 'Q2 26', yoy: 1.9 },     // INDEC 16/12/2026 (revisado; 17/09/2026: +2,0%) · −1,0% trim. desest.
   { quarter: 'Q3 26', yoy: -1.3 },    // INDEC 16/12/2026 · −1,6% trim. desest. · acumulado ene–sep +1,0%
 ];
