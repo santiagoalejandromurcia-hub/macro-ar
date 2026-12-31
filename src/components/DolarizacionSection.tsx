@@ -55,7 +55,7 @@ function DepTooltip({ active, payload, label }: { active?: boolean; payload?: Ar
       <p className="text-gray-400 mb-1">{label}</p>
       {payload.map((p) => (
         <p key={p.name} style={{ color: p.color }}>
-          {p.name}: <span className="font-bold">{p.value.toLocaleString("es-AR")} mm USD</span>
+          {p.name}: <span className="font-bold">{p.value.toLocaleString("es-AR")} millones de USD</span>
         </p>
       ))}
     </div>
@@ -89,7 +89,7 @@ function TabEvolucion() {
     <div className="space-y-4">
       <p className="text-gray-400 text-sm leading-relaxed">
         Porcentaje del total de depósitos bancarios denominado en dólares, valuado a tipo de cambio oficial y blue.
-        Un valor alto refleja desconfianza en el peso; la caída post-2024 indica re-pesos y confianza creciente.
+        Incluye depósitos de los sectores público y privado no financieros al cierre de cada mes.
       </p>
 
       <ResponsiveContainer width="100%" height={360}>
@@ -154,13 +154,13 @@ function TabEvolucion() {
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-2">
         {[
-          { label: "Actual (Feb 2026)", val: `${fmt(dolarizacionSummary.actual)}%`, sub: "TC Oficial", color: "text-blue-400" },
+          { label: "Actual (Nov 2026)", val: `${fmt(dolarizacionSummary.actual)}%`, sub: "TC Oficial", color: "text-blue-400" },
           { label: "Máximo histórico", val: `${fmt(dolarizacionSummary.maximo)}%`, sub: dolarizacionSummary.maximoFecha, color: "text-red-400" },
           { label: "Mínimo histórico", val: `${fmt(dolarizacionSummary.minimo)}%`, sub: dolarizacionSummary.minimoFecha, color: "text-green-400" },
           {
             label: "Variación 12 meses",
             val: `${dolarizacionSummary.variacion12m > 0 ? "+" : ""}${fmt(dolarizacionSummary.variacion12m)} pp`,
-            sub: "vs Feb 2025",
+            sub: "vs Nov 2025",
             color: dolarizacionSummary.variacion12m < 0 ? "text-green-400" : "text-red-400",
           },
         ].map((kpi) => (
@@ -199,8 +199,7 @@ function TabDepositos() {
       <div>
         <p className="text-gray-400 text-sm leading-relaxed mb-3">
           Evolución mensual de los depósitos en dólares en el sistema bancario argentino (en millones de USD).
-          La caída post-2019 refleja corrida bancaria; la recuperación post-2023 muestra re-dolarización parcial
-          dentro del sistema formal bajo el nuevo gobierno.
+          Incluye los depósitos de los sectores público y privado no financieros publicados por el BCRA.
         </p>
         <ResponsiveContainer width="100%" height={280}>
           <AreaChart data={dolarizacionData} margin={{ top: 10, right: 20, left: 0, bottom: 0 }}>
@@ -245,7 +244,7 @@ function TabDepositos() {
       </div>
 
       <div>
-        <p className="text-gray-400 text-xs mb-2">Promedio anual — depósitos en USD (mm USD)</p>
+        <p className="text-gray-400 text-xs mb-2">Promedio anual, depósitos en USD (millones de USD)</p>
         <ResponsiveContainer width="100%" height={180}>
           <BarChart data={yearData} margin={{ top: 4, right: 20, left: 0, bottom: 0 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
@@ -257,7 +256,7 @@ function TabDepositos() {
                   <div className="bg-gray-900 border border-gray-700 rounded px-3 py-2 text-sm">
                     <p className="text-gray-400">{label}</p>
                     <p className="text-green-400 font-bold">
-                      {Number(payload[0].value).toLocaleString("es-AR")} mm USD
+                      {Number(payload[0].value).toLocaleString("es-AR")} millones de USD
                     </p>
                   </div>
                 ) : null
@@ -280,9 +279,8 @@ function TabContexto() {
   return (
     <div className="space-y-4">
       <p className="text-gray-400 text-sm leading-relaxed">
-        La dolarización de portafolios tiende a subir cuando la inflación interanual acelera
-        (correlación positiva) y a bajar cuando la inflación cede. El desanclaje de
-        expectativas retroalimenta la demanda de activos dolarizados.
+        Comparación entre la proporción de depósitos en dólares y la inflación interanual.
+        El IPC nacional interanual del INDEC está disponible desde diciembre de 2017.
       </p>
 
       <ResponsiveContainer width="100%" height={340}>
@@ -347,10 +345,10 @@ function TabContexto() {
       <div className="bg-gray-800/40 rounded-lg p-4 border border-gray-700/50 text-sm">
         <p className="text-gray-300 font-medium mb-2">Lecturas clave</p>
         <ul className="space-y-1.5 text-gray-400 text-xs leading-relaxed">
-          <li>• <span className="text-white">Sep 2018:</span> dolarización pico de 36.7% — crisis cambiaria, BCRA sube tasas al 60% TNA.</li>
-          <li>• <span className="text-white">2019–2021:</span> dolarización alta y estable pese al cepo. Brecha ensanchada actúa como proxy de desconfianza.</li>
-          <li>• <span className="text-white">Nov 2023:</span> mínimo histórico de 7.5% justo antes de la devaluación Milei — el dato de TC oficial subestimaba el verdadero valor.</li>
-          <li>• <span className="text-white">May 2026:</span> 9.0% — confianza en el peso en máximos desde 2016. IPC i.a. noviembre 2026: 31,9% (INDEC).</li>
+          <li>• <span className="text-white">2019-08:</span> máximo de la serie, 36,3% al tipo de cambio oficial.</li>
+          <li>• <span className="text-white">Sep 2018:</span> dolarización de 33,5% al tipo de cambio oficial.</li>
+          <li>• <span className="text-white">2023-10:</span> mínimo de la serie, 13,6% al tipo de cambio oficial y 29,3% al blue.</li>
+          <li>• <span className="text-white">Nov 2026:</span> 29,7% al tipo de cambio oficial y 30,7% al blue. IPC interanual: 31,9% (INDEC).</li>
         </ul>
       </div>
     </div>
@@ -385,21 +383,21 @@ export function DolarizacionSection() {
         <div className="bg-gray-800/40 border border-gray-700/40 rounded-xl p-4">
           <p className="text-gray-400 text-xs mb-1">Máximo histórico</p>
           <p className="text-3xl font-bold text-red-400">{fmt(dolarizacionSummary.maximo)}%</p>
-          <p className="text-gray-500 text-xs mt-1">Sep 2018 · Crisis TC</p>
+          <p className="text-gray-500 text-xs mt-1">Ago 2019 · Post-PASO</p>
         </div>
         <div className="bg-gray-800/40 border border-gray-700/40 rounded-xl p-4">
           <p className="text-gray-400 text-xs mb-1">Dep. USD en bancos</p>
           <p className="text-3xl font-bold text-green-400">
-            USD {(dolarizacionSummary.depUsdActual / 1000).toFixed(1)}bn
+            USD {(dolarizacionSummary.depUsdActual / 1000).toFixed(1).replace(".", ",")} mil M
           </p>
-          <p className="text-gray-500 text-xs mt-1">Sistema bancario formal</p>
+          <p className="text-gray-500 text-xs mt-1">{dolarizacionSummary.fechaActualizacion} · Sistema bancario formal</p>
         </div>
         <div className="bg-gray-800/40 border border-gray-700/40 rounded-xl p-4">
           <p className="text-gray-400 text-xs mb-1">Variación 12 meses</p>
           <p className={`text-3xl font-bold ${dolarizacionSummary.variacion12m < 0 ? "text-green-400" : "text-red-400"}`}>
             {dolarizacionSummary.variacion12m > 0 ? "+" : ""}{fmt(dolarizacionSummary.variacion12m)} pp
           </p>
-          <p className="text-gray-500 text-xs mt-1">vs Feb 2025</p>
+          <p className="text-gray-500 text-xs mt-1">vs Nov 2025</p>
         </div>
       </div>
 
@@ -431,8 +429,8 @@ export function DolarizacionSection() {
 
       {/* Footer */}
       <div className="text-xs text-gray-600 border-t border-gray-800 pt-3">
-        Fuentes: BCRA (depósitos bancarios en USD y ARS), INDEC (IPC). Dolarización = (Dep.USD × TC_Oficial) / (Dep.USD × TC_Oficial + Dep.ARS) × 100.
-        Datos construidos con series oficiales Oct 2016 – Feb 2026.
+        Fuentes: <a href="https://api.bcra.gob.ar/estadisticas/v4.0/monetarias" className="underline" target="_blank" rel="noopener">BCRA</a> (depósitos bancarios en USD y ARS y tipo de cambio mayorista), INDEC (IPC) y <a href="https://api.argentinadatos.com/v1/cotizaciones/dolares/blue" className="underline" target="_blank" rel="noopener">ArgentinaDatos</a> (dólar blue venta). Dolarización = (Dep.USD × TC) / (Dep.USD × TC + Dep.ARS) × 100.
+        Datos de cierre mensual de Oct 2016 a Nov 2026.
       </div>
     </section>
   );
